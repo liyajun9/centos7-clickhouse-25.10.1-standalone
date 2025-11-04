@@ -1,0 +1,67 @@
+# === General ===
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.bak
+
+# === Node / Python / Go / Java (optional sections, uncomment as needed) ===
+# node_modules/
+# dist/
+# build/
+# __pycache__/
+# *.pyc
+# target/
+# bin/
+# obj/
+
+# === Docker ===
+# Ignore local docker-compose override files
+docker-compose.override.yml
+docker-compose.*.yml
+
+# Ignore Docker build context outputs
+**/Dockerfile~
+**/Dockerfile.*
+!**/Dockerfile        # Keep actual Dockerfiles
+
+# Ignore image build artifacts
+*.tar
+*.img
+*.iso
+*.qcow2
+*.vmdk
+*.vdi
+*.box
+
+# Ignore volumes and temp mounts
+data/
+volumes/
+tmp/
+cache/
+.docker/
+
+# === Environment & Secrets ===
+.env
+.env.*
+!.env.example         # Keep example env file
+secrets/
+*.pem
+*.key
+*.crt
+
+# === IDE / Editor files ===
+.vscode/
+.idea/
+*.iml
+
+# === Git ===
+#.gitignore
+#.gitmodules
+
+# === OS-specific ===
+ehthumbs.db
+Icon?
+Desktop.ini
+
